@@ -151,7 +151,7 @@ def enumerate_kt_devices() -> List[Dict]:
                         "pid_hex": f"0x{pid:04X}",
                         "mode_label": mode_label,
                         "mode_label_en": mode_label_en,
-                        "has_mic": (vid == 0x31B2 and pid == 0x0111),
+                        "has_mic": (vid == 0x31B2 and pid in (0x0111, 0x0021)),
                     })
                     break
     finally:

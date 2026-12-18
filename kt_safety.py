@@ -18,6 +18,7 @@ from typing import Dict, List, Set, Tuple
 ALLOWED_VID_PIDS: List[Tuple[int, int, str, str]] = [
     (0x31B2, 0x0111, "TRRS 带麦模式 (KTMicro 官方 ID)", "TRRS Mic Mode (KTMicro Official ID)"),
     (0x0BDA, 0x0023, "TRS 无麦模式 (借用 Realtek VID)", "TRS No-Mic Mode (Reused Realtek VID)"),
+    (0x31B2, 0x0021, "Mozos GM-ONE USB 麦克风", "Mozos GM-ONE USB microphone (KTMicro, same 0x4B map)"),
 ]
 
 RPT_ID_DSP = 0x4B          # 'K' — the ONLY report ID this suite ever sends

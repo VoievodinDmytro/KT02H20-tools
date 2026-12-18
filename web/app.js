@@ -294,7 +294,7 @@ const I18N = {
   },
 };
 
-let lang = (localStorage.getItem("kt_lang") === "en") ? "en" : "zh";
+let lang = (localStorage.getItem("kt_lang") === "zh") ? "zh" : "en";
 const t = (k) => I18N[lang][k];
 
 const PGA_ADC_GAINS = ["0 dB", "-6 dB", "8 dB", "14 dB", "20 dB", "26 dB", "32 dB", "44 dB"];
